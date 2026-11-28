@@ -23,7 +23,7 @@ Two tracks, one bridge: people in Bangladesh search Google and ChatGPT in Bangli
 ## Now
 
 - A 12-month public build challenge: **Dec 2026 – Nov 2027**, shipping both tracks in small, reviewed PRs.
-- Monthly progress notes; benchmark scores and AI-visibility metrics: **not measured yet**.
+
 
 ## Contact
 
