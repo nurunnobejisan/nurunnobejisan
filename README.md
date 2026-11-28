@@ -6,21 +6,26 @@
 
 Two tracks, one bridge: people in Bangladesh search Google and ChatGPT in Banglish.
 
-| SEO Studio (SEO/GEO) | Bangla AI |
-| --- | --- |
-| **SEO-Studio** — audits any URL for technical SEO, schema and AI-search readiness; web app + Chrome extension. **live** · [repo](https://github.com/nurunnobejisan/SEO-Studio) | **banglish-normalizer** — Bangla/Banglish text normalization. **coming Dec 2026** |
-|  | **BanglaTau** — executable tool-calling benchmark for Bangla/Banglish agents. **alpha** · [repo](https://github.com/nurunnobejisan/BanglaTau) |
-|  | **niyom** — time-aware knowledge graph + API for Bangladesh Bank circulars. **alpha** · [repo](https://github.com/nurunnobejisan/niyom) |
-|  | **lambda-afterwork** — safe post-response work for AWS Lambda + linter. **alpha** · [repo](https://github.com/nurunnobejisan/lambda-afterwork) |
+## What I'm building
+
+**1. SEO Studio — SEO/GEO tooling**
+
+- [SEO-Studio](https://github.com/nurunnobejisan/SEO-Studio) — audits any URL for technical SEO, schema and AI-search readiness; web app + Chrome extension.
+- GEO / AI-visibility experiments — open methods and fixtures; results **not measured yet**.
+
+**2. Bangla AI — open Bengali NLP**
+
+- [BanglaTau](https://github.com/nurunnobejisan/BanglaTau) — tool-calling benchmark for Bangla/Banglish agents.
+- [niyom](https://github.com/nurunnobejisan/niyom) — time-aware knowledge graph and API for Bangladesh Bank circulars.
+- [lambda-afterwork](https://github.com/nurunnobejisan/lambda-afterwork) — safe post-response work for AWS Lambda, with an AST checker.
+- banglish-normalizer — Bangla/Banglish text normalization. **coming soon**.
 
 ## Now
 
-- Building banglish-normalizer (v0.1 by 29 Dec 2026) and the SEO Studio Chrome extension.
-- Publishing monthly progress notes on both tracks from Dec 2026 to Nov 2027.
-- Starting an M.Sc. in Web and Data Science at Universität Koblenz, April 2027.
+- A 12-month public build challenge: **Dec 2026 – Nov 2027**, shipping both tracks in small, reviewed PRs.
+- Monthly progress notes; benchmark scores and AI-visibility metrics: **not measured yet**.
 
-## Collaborate
+## Contact
 
-- Bengali NLP datasets, agent benchmarks, SEO/GEO tooling.
+- LinkedIn: [linkedin.com/in/nurunnobe](https://www.linkedin.com/in/nurunnobe/)
 - Issues in Bangla are welcome — বাংলায় issue খুলতে পারেন.
-- LinkedIn: [linkedin.com/in/nurunnobe](https://www.linkedin.com/in/nurunnobe/) · Email: [jisanjomadder@gmail.com](mailto:jisanjomadder@gmail.com)
