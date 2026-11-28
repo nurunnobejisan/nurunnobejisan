@@ -28,4 +28,4 @@ Two tracks, one bridge: people in Bangladesh search Google and ChatGPT in Bangli
 ## Contact
 
 - LinkedIn: [linkedin.com/in/nurunnobe](https://www.linkedin.com/in/nurunnobe/)
-- Issues in Bangla are welcome — বাংলায় issue খুলতে পারেন.
+- Issues in Bangla are welcome 
