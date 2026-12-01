@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify all 12 public repos are linked in README.md
+        run: |
+          python3 - <<'EOF'
+          from pathlib import Path
+          readme = Path("README.md").read_text(encoding="utf-8")
+          expected = [
+              "nurunnobejisan", "BanglaTau", "SEO-Studio", "seo-studio-wp",
+              "seo-visibility-report", "niyom", "banglish-normalizer",
+              "lambda-afterwork", "repo-pulse-api", "bangla-habit-tracker",
+              "flutter-math-toolkit", "bangla-recipe-app",
+          ]
+          missing = [r for r in expected if f"nurunnobejisan/{r}" not in readme]
+          assert not missing, f"Missing public repos in README.md: {missing}"
+          print(f"Verified all {len(expected)} public repos in README.md")
+          EOF
