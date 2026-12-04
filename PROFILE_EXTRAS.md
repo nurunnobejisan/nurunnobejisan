@@ -17,11 +17,17 @@ Dhaka, Bangladesh
 ## 3. Pinned-repo order (pin exactly in this order)
 
 1. **BanglaTau** — https://github.com/nurunnobejisan/BanglaTau
-   *The first Bangla/Banglish τ-bench for tool-calling customer-service agents*
-2. **Niyom (নিয়ম)** — https://github.com/nurunnobejisan/niyom
-   *Bangladesh Bank circulars as a time-aware knowledge graph + MCP server*
-3. **Coming soon** — third slot (Flutter/Dart project or lambda-afterwork)
-4. Your best Flutter/Dart repos (add when ready)
+   *Executable tool-calling benchmark for Bangla/Banglish agents, scored on final DB state*
+2. **SEO-Studio** — https://github.com/nurunnobejisan/SEO-Studio
+   *Universal SEO & GEO auditing web app + Chrome MV3 extension across six vertical packs*
+3. **niyom** — https://github.com/nurunnobejisan/niyom
+   *Open, time-aware knowledge graph + API + MCP server for Bangladesh Bank circulars*
+4. **lambda-afterwork** — https://github.com/nurunnobejisan/lambda-afterwork
+   *Post-response background execution & AST checker for AWS Lambda (Python/FastAPI/Mangum)*
+5. **banglish-normalizer** — https://github.com/nurunnobejisan/banglish-normalizer
+   *Detect, transliterate, and normalize Banglish and Bangla text for search and NLP*
+6. **seo-studio-wp** — https://github.com/nurunnobejisan/seo-studio-wp
+   *WordPress companion plugin for SEO Studio (`llms.txt`, JSON-LD, AI crawler policy, Bangla slugs)*
 
 ## 4. Account settings checklist
 
