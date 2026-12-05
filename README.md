@@ -1,31 +1,67 @@
 <h1 align="center">Nurunnobe Jisan</h1>
 
 <p align="center">
-  <b>Search + AI for Bangla: SEO/GEO tools and open Bengali NLP, from Dhaka 🇧🇩</b>
+  <b>SEO &amp; GEO engineer and Flutter developer · Dhaka, Bangladesh 🇧🇩</b>
 </p>
 
-Two tracks, one bridge: people in Bangladesh search Google and ChatGPT in Banglish.
+<p align="center">
+  <i>Open AI infrastructure for Bangla: honest SEO/GEO tooling + executable Bangla/Banglish agent evaluation.</i>
+</p>
 
-## What I'm building
+---
 
-**1. SEO Studio — SEO/GEO tooling**
+## Featured projects
 
-- [SEO-Studio](https://github.com/nurunnobejisan/SEO-Studio) — audits any URL for technical SEO, schema and AI-search readiness; web app + Chrome extension.
-- GEO / AI-visibility experiments — open methods and fixtures; results **not measured yet**.
+### 1. [SEO-Studio](https://github.com/nurunnobejisan/SEO-Studio) — Universal SEO & GEO audit web app + Chrome extension
 
-**2. Bangla AI — open Bengali NLP**
+**Problem:** sites need one honest audit of technical SEO, structured data and AI-search readiness without shipping data to a hosted LLM.
 
-- [BanglaTau](https://github.com/nurunnobejisan/BanglaTau) — tool-calling benchmark for Bangla/Banglish agents.
-- [niyom](https://github.com/nurunnobejisan/niyom) — time-aware knowledge graph and API for Bangladesh Bank circulars.
-- [lambda-afterwork](https://github.com/nurunnobejisan/lambda-afterwork) — safe post-response work for AWS Lambda, with an AST checker.
-- banglish-normalizer — Bangla/Banglish text normalization. **coming soon**.
+[![CI](https://github.com/nurunnobejisan/SEO-Studio/actions/workflows/ci.yml/badge.svg)](https://github.com/nurunnobejisan/SEO-Studio/actions/workflows/ci.yml)
+[![Version](https://img.shields.io/github/package-json/v/nurunnobejisan/SEO-Studio?label=version)](https://github.com/nurunnobejisan/SEO-Studio)
+[![License: MIT](https://img.shields.io/github/license/nurunnobejisan/SEO-Studio)](https://github.com/nurunnobejisan/SEO-Studio/blob/main/LICENSE)
 
-## Now
+- Universal 11-dimension SEO/GEO audit with **provenance labels** — `measured` / `estimated` / `unavailable` — and honest "not measured" output; no fabricated numbers.
+- **Chrome MV3 extension** + self-healing **CMS patch plans** (WordPress/Shopify/Webflow/HTML) + **HTML/PDF/CSV/PPTX** export; Bangla/Banglish SEO support.
+- **Zero hosted-LLM egress** contract; offline own-model + deterministic fallback; no Anthropic/OpenAI/Gemini/Semrush request paths.
 
-- A 12-month public build challenge: **Dec 2026 – Nov 2027**, shipping both tracks in small, reviewed PRs.
+**Live app:** https://seo-studio-one.vercel.app · **Repo:** https://github.com/nurunnobejisan/SEO-Studio
 
+### 2. [BanglaTau](https://github.com/nurunnobejisan/BanglaTau) — Executable tool-calling benchmark for Bangla/Banglish agents
+
+**Problem:** Bangla/Banglish customer-service agents need an **executable, policy-bound benchmark scored on final database state**, not prose questions.
+
+[![CI](https://github.com/nurunnobejisan/BanglaTau/actions/workflows/ci.yml/badge.svg)](https://github.com/nurunnobejisan/BanglaTau/actions/workflows/ci.yml)
+[![Version](https://img.shields.io/badge/version-2.1.0-blue)](https://github.com/nurunnobejisan/BanglaTau/blob/main/pyproject.toml)
+[![License: code MIT](https://img.shields.io/github/license/nurunnobejisan/BanglaTau)](https://github.com/nurunnobejisan/BanglaTau/blob/main/LICENSE) [![data CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-blue)](https://github.com/nurunnobejisan/BanglaTau/blob/main/LICENSE-DATA)
+
+- **192 synthetic tasks** across 4 fictional domains (`mfs`/`fcommerce`/`bank`/`telecom`); `banglatau oracle --all` replays **192/192** in CI; frozen `v1.0` taskset + fingerprint.
+- **C0–C3** language conditions; **pass^k** (k=1…4) + **language fidelity** + failure taxonomy; **model scores: not measured yet** (honest empty leaderboard).
+- **100% synthetic data** (fictional brands, `01000000xxx`, fabricated NID); **code MIT / data CC BY 4.0**; CI-enforced decontamination + brand blocklist.
+
+**Repo:** https://github.com/nurunnobejisan/BanglaTau · **Docs:** https://github.com/nurunnobejisan/BanglaTau/tree/main/docs · **Leaderboard:** [results/LEADERBOARD.md](https://github.com/nurunnobejisan/BanglaTau/blob/main/results/LEADERBOARD.md) *(no verified results yet)*
+
+---
+
+## About me
+
+**Nurunnobe Jisan** — **SEO & GEO engineer and Flutter developer**, **Dhaka, Bangladesh**. Building honest, open, evidence-based tooling for Bangla/Banglish search and AI agents; shipping in small, reviewed PRs. (Repo versions above reflect each project's package metadata as-is; version sync is in progress.)
 
 ## Contact
 
 - LinkedIn: [linkedin.com/in/nurunnobe](https://www.linkedin.com/in/nurunnobe/)
-- Issues in Bangla are welcome 
+- X / Twitter: [@nurunnobejisan](https://twitter.com/nurunnobejisan)
+- Facebook: [nurunnobejisan](https://www.facebook.com/nurunnobejisan)
+- Instagram: [@nurunnobejisan](https://www.instagram.com/nurunnobejisan/)
+- Fiverr: [fiverr.com/nurunnobejisan](https://www.fiverr.com/nurunnobejisan)
+- GitHub: [@nurunnobejisan](https://github.com/nurunnobejisan)
+
+## Suggested pins
+
+Pin **these two first**, in this order (a GitHub-account setting; **not** applied here — approve to apply):
+
+1. **[SEO-Studio](https://github.com/nurunnobejisan/SEO-Studio)**
+2. **[BanglaTau](https://github.com/nurunnobejisan/BanglaTau)**
+
+*(Suggested topics for these repos, propose-then-apply after approval — Phase 4: e.g. `seo`, `geo`, `ai-search`, `nextjs`, `chrome-extension`, `bangla`, `banglish`, `flutter`; `benchmark`, `tool-calling`, `bangla`, `banglish`, `llm-agents`, `bangladesh`.)*
+
+<sub>This profile features only SEO-Studio + BanglaTau first. No stats/numbers are fabricated; badges read live CI/license/version sources. `PROFILE_EXTRAS.md` (manual checklist + an older pin order incl. `niyom`) still needs syncing; contact links use only what my repos already use.</sub>
