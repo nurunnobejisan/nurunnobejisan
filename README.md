@@ -64,4 +64,4 @@ Pin **these two first**, in this order (a GitHub-account setting; **not** applie
 
 *(Suggested topics for these repos, propose-then-apply after approval — Phase 4: e.g. `seo`, `geo`, `ai-search`, `nextjs`, `chrome-extension`, `bangla`, `banglish`, `flutter`; `benchmark`, `tool-calling`, `bangla`, `banglish`, `llm-agents`, `bangladesh`.)*
 
-<sub>This profile features only SEO-Studio + BanglaTau first. No stats/numbers are fabricated; badges read live CI/license/version sources. `PROFILE_EXTRAS.md` (manual checklist + an older pin order incl. `niyom`) still needs syncing; contact links use only what my repos already use.</sub>
+<sub>This profile features only SEO-Studio + BanglaTau first. No stats/numbers are fabricated; badges read live CI/license/version sources. `PROFILE_EXTRAS.md` pin order + contact links synced to match; actual GitHub pins/topics not applied (approve to apply); version-sync in progress. Contact links use only what my repos already use.</sub>
