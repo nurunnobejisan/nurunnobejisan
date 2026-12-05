@@ -38,7 +38,7 @@
 - **C0–C3** language conditions; **pass^k** (k=1…4) + **language fidelity** + failure taxonomy; **model scores: not measured yet** (honest empty leaderboard).
 - **100% synthetic data** (fictional brands, `01000000xxx`, fabricated NID); **code MIT / data CC BY 4.0**; CI-enforced decontamination + brand blocklist.
 
-**Repo:** https://github.com/nurunnobejisan/BanglaTau · **Docs:** https://github.com/nurunnobejisan/BanglaTau/tree/main/docs · **Leaderboard:** [results/LEADERBOARD.md](https://github.com/nurunnobejisan/BanglaTau/blob/main/results/LEADERBOARD.md) *(no verified results yet)*
+**Repo:** https://github.com/nurunnobejisan/BanglaTau · **Docs:** https://github.com/nurunnobejisan/BanglaTau/tree/main/docs · **Leaderboard:** [results/LEADERBOARD.md](https://github.com/nurunnobejisan/BanglaTau/blob/main/results/LEADERBOARD.md) 
 
 ---
 
