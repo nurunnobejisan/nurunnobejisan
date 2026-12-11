@@ -31,10 +31,10 @@
 **Problem:** Bangla/Banglish customer-service agents need an **executable, policy-bound benchmark scored on final database state**, not prose questions.
 
 [![CI](https://github.com/nurunnobejisan/BanglaTau/actions/workflows/ci.yml/badge.svg)](https://github.com/nurunnobejisan/BanglaTau/actions/workflows/ci.yml)
-[![Version](https://img.shields.io/badge/version-2.1.0-blue)](https://github.com/nurunnobejisan/BanglaTau/blob/main/pyproject.toml)
+[![Version](https://img.shields.io/badge/version-21.0.0-blue)](https://github.com/nurunnobejisan/BanglaTau/blob/main/pyproject.toml)
 [![License: code MIT](https://img.shields.io/github/license/nurunnobejisan/BanglaTau)](https://github.com/nurunnobejisan/BanglaTau/blob/main/LICENSE) [![data CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-blue)](https://github.com/nurunnobejisan/BanglaTau/blob/main/LICENSE-DATA)
 
-- **192 synthetic tasks** across 4 fictional domains (`mfs`/`fcommerce`/`bank`/`telecom`); `banglatau oracle --all` replays **192/192** in CI; frozen `v1.0` taskset + fingerprint.
+- **444 oracle-verified root tasks** across 9 fictional domains + cross-domain; launch core is the frozen **192-task `v1.0`** (`mfs`/`fcommerce`/`bank`/`telecom`); `banglatau oracle --all` replays **444/444** in CI; 2,871-task canonical suite is experimental.
 - **C0–C3** language conditions; **pass^k** (k=1…4) + **language fidelity** + failure taxonomy; **model scores: not measured yet** (honest empty leaderboard).
 - **100% synthetic data** (fictional brands, `01000000xxx`, fabricated NID); **code MIT / data CC BY 4.0**; CI-enforced decontamination + brand blocklist.
 
@@ -44,7 +44,7 @@
 
 ## About me
 
-**Nurunnobe Jisan** — **SEO & GEO engineer and Flutter developer**, **Dhaka, Bangladesh**. Building honest, open, evidence-based tooling for Bangla/Banglish search and AI agents; shipping in small, reviewed PRs. (Repo versions above reflect each project's package metadata as-is; version sync is in progress.)
+**Nurunnobe Jisan** — **SEO & GEO engineer and Flutter developer**, **Dhaka, Bangladesh**. Building honest, open, evidence-based tooling for Bangla/Banglish search and AI agents; shipping in small, reviewed PRs. (Repo versions above reflect each project's package metadata as-is.)
 
 ## Contact
 
