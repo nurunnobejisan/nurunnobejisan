@@ -38,13 +38,33 @@
 - **C0–C3** language conditions; **pass^k** (k=1…4) + **language fidelity** + failure taxonomy; **model scores: not measured yet** (honest empty leaderboard).
 - **100% synthetic data** (fictional brands, `01000000xxx`, fabricated NID); **code MIT / data CC BY 4.0**; CI-enforced decontamination + brand blocklist.
 
-**Repo:** https://github.com/nurunnobejisan/BanglaTau · **Docs:** https://github.com/nurunnobejisan/BanglaTau/tree/main/docs · **Leaderboard:** [results/LEADERBOARD.md](https://github.com/nurunnobejisan/BanglaTau/blob/main/results/LEADERBOARD.md) 
+**Repo:** https://github.com/nurunnobejisan/BanglaTau · **Docs:** https://github.com/nurunnobejisan/BanglaTau/tree/main/docs · **Leaderboard:** [results/LEADERBOARD.md](https://github.com/nurunnobejisan/BanglaTau/blob/main/results/LEADERBOARD.md)
+
+---
+
+## Recently updated repositories
+
+<!--START_SECTION:recent-repos-->
+- **[strategy-list-automation](https://github.com/nurunnobejisan/strategy-list-automation)** (Python, ★ 0, updated 2026-12-14) — No description
+- **[SEO-Studio](https://github.com/nurunnobejisan/SEO-Studio)** (TypeScript, ★ 1, updated 2026-12-14) — Universal SEO & GEO auditing web app + Chrome MV3 extension: technical SEO, structured data, AI-search readiness, and exportable reports across six vertical packs.
+- **[BanglaTau](https://github.com/nurunnobejisan/BanglaTau)** (Python, ★ 2, updated 2026-12-11) — BanglaTau-2000 (v20.0.0): 2,071-task executable Bangla, Banglish & South Asian AI agent benchmark across 8 domains & C0–C23 (MCP, A2A, Policy-RAG, OS, Invariants, Merkle).
+- **[rickshaw-biye](https://github.com/nurunnobejisan/rickshaw-biye)** (TypeScript, ★ 0, updated 2026-12-08) — Bangladeshi rickshaw-art inspired mobile-first digital wedding invitation (Next.js, TypeScript, Tailwind, Framer Motion). Live: https://rickshaw-biye.vercel.app
+- **[schemacraft-ai](https://github.com/nurunnobejisan/schemacraft-ai)** (Python, ★ 0, updated 2026-12-08) — Automated Schema.org @graph generator, visual knowledge graph studio, and multi-tab Google Docs exporter
+
+<sub>Auto-updated: 2026-12-14 14:09 UTC</sub>
+<!--END_SECTION:recent-repos-->
+
+---
+
+## GitHub Metrics
+
+![GitHub Metrics](./metrics/metrics.svg)
 
 ---
 
 ## About me
 
-**Nurunnobe Jisan** — **SEO & GEO engineer and Flutter developer**, **Dhaka, Bangladesh**. Building honest, open, evidence-based tooling for Bangla/Banglish search and AI agents; shipping in small, reviewed PRs. (Repo versions above reflect each project's package metadata as-is.)
+**Nurunnobe Jisan** — **SEO & GEO engineer and Flutter developer**, **Dhaka, Bangladesh**. Building honest, open, evidence-based tooling for Bangla/Banglish search and AI agents; shipping in small, reviewed PRs.
 
 ## Contact
 
@@ -54,14 +74,3 @@
 - Instagram: [@nurunnobejisan](https://www.instagram.com/nurunnobejisan/)
 - Fiverr: [fiverr.com/nurunnobejisan](https://www.fiverr.com/nurunnobejisan)
 - GitHub: [@nurunnobejisan](https://github.com/nurunnobejisan)
-
-## Suggested pins
-
-Pin **these two first**, in this order (a GitHub-account setting; **not** applied here — approve to apply):
-
-1. **[SEO-Studio](https://github.com/nurunnobejisan/SEO-Studio)**
-2. **[BanglaTau](https://github.com/nurunnobejisan/BanglaTau)**
-
-*(Suggested topics for these repos, propose-then-apply after approval — Phase 4: e.g. `seo`, `geo`, `ai-search`, `nextjs`, `chrome-extension`, `bangla`, `banglish`, `flutter`; `benchmark`, `tool-calling`, `bangla`, `banglish`, `llm-agents`, `bangladesh`.)*
-
-<sub>This profile features only SEO-Studio + BanglaTau first. No stats/numbers are fabricated; badges read live CI/license/version sources. `PROFILE_EXTRAS.md` pin order + contact links synced to match; actual GitHub pins/topics not applied (approve to apply); version-sync in progress. Contact links use only what my repos already use.</sub>
