@@ -45,13 +45,13 @@
 ## Recently updated repositories
 
 <!--START_SECTION:recent-repos-->
-- **[strategy-list-automation](https://github.com/nurunnobejisan/strategy-list-automation)** (Python, ★ 0, updated 2026-12-14) — No description
-- **[SEO-Studio](https://github.com/nurunnobejisan/SEO-Studio)** (TypeScript, ★ 1, updated 2026-12-14) — Universal SEO & GEO auditing web app + Chrome MV3 extension: technical SEO, structured data, AI-search readiness, and exportable reports across six vertical packs.
-- **[BanglaTau](https://github.com/nurunnobejisan/BanglaTau)** (Python, ★ 2, updated 2026-12-11) — BanglaTau-2000 (v20.0.0): 2,071-task executable Bangla, Banglish & South Asian AI agent benchmark across 8 domains & C0–C23 (MCP, A2A, Policy-RAG, OS, Invariants, Merkle).
-- **[rickshaw-biye](https://github.com/nurunnobejisan/rickshaw-biye)** (TypeScript, ★ 0, updated 2026-12-08) — Bangladeshi rickshaw-art inspired mobile-first digital wedding invitation (Next.js, TypeScript, Tailwind, Framer Motion). Live: https://rickshaw-biye.vercel.app
-- **[schemacraft-ai](https://github.com/nurunnobejisan/schemacraft-ai)** (Python, ★ 0, updated 2026-12-08) — Automated Schema.org @graph generator, visual knowledge graph studio, and multi-tab Google Docs exporter
+- **[seo-geo-visibility-studio](https://github.com/nurunnobejisan/seo-geo-visibility-studio)** (TypeScript, ★ 0, updated 2026-12-15) — 4-Step Hospitality SEO & AI Visibility (GEO) Pipeline, Brand-Safety Domain Crawler, and 6-Slide Executive Report Studio
+- **[flutter-math-toolkit](https://github.com/nurunnobejisan/flutter-math-toolkit)** (Dart, ★ 0, updated 2026-12-15) — All-in-one Flutter math app: quizzes, games, BMI & age calculators, and unit/currency converters.
+- **[bangla-habit-tracker](https://github.com/nurunnobejisan/bangla-habit-tracker)** (Dart, ★ 0, updated 2026-12-15) — Habit tracking app built with Flutter, designed for Bangla-language users.
+- **[bangla-recipe-app](https://github.com/nurunnobejisan/bangla-recipe-app)** (Dart, ★ 0, updated 2026-12-15) — Recipe browsing app built with Flutter — explore dishes from a structured JSON dataset.
+- **[seo-studio-wp](https://github.com/nurunnobejisan/seo-studio-wp)** (PHP, ★ 0, updated 2026-12-15) — Free WordPress companion for SEO Studio: llms.txt, JSON-LD, AI crawler policy, Bangla slugs
 
-<sub>Auto-updated: 2026-12-14 14:09 UTC</sub>
+<sub>Auto-updated: 2026-12-15 17:47 UTC</sub>
 <!--END_SECTION:recent-repos-->
 
 ---
