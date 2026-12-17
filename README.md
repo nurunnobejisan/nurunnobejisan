@@ -45,13 +45,13 @@
 ## Recently updated repositories
 
 <!--START_SECTION:recent-repos-->
+- **[BanglaTau](https://github.com/nurunnobejisan/BanglaTau)** (Python, ★ 2, updated 2026-12-17) — BanglaTau-2000 (v20.0.0): 2,071-task executable Bangla, Banglish & South Asian AI agent benchmark across 8 domains & C0–C23 (MCP, A2A, Policy-RAG, OS, Invariants, Merkle).
+- **[schemacraft-ai](https://github.com/nurunnobejisan/schemacraft-ai)** (Python, ★ 0, updated 2026-12-16) — Automated Schema.org @graph generator, visual knowledge graph studio, and multi-tab Google Docs exporter
 - **[SEO-Studio](https://github.com/nurunnobejisan/SEO-Studio)** (TypeScript, ★ 1, updated 2026-12-16) — Universal SEO, AEO, GEO, AIO & SXO Audit Studio + Chrome MV3 Extension: zero-egress live HTML crawler, 580px/920px SERP pixel budgeting, JSON-LD intelligence, and executive PDF reporting.
 - **[seo-visibility-report](https://github.com/nurunnobejisan/seo-visibility-report)** (Python, ★ 0, updated 2026-12-16) — Python pipeline that turns crawl and performance data into clear SEO visibility reports.
 - **[strategy-list-automation](https://github.com/nurunnobejisan/strategy-list-automation)** (Python, ★ 0, updated 2026-12-16) — Crawl any site, audit 166 directories and citation sources in real time, and export a Google Sheets-ready directory strategy list.
-- **[schemacraft-ai](https://github.com/nurunnobejisan/schemacraft-ai)** (Python, ★ 0, updated 2026-12-16) — Automated Schema.org @graph generator, visual knowledge graph studio, and multi-tab Google Docs exporter
-- **[seo-geo-visibility-studio](https://github.com/nurunnobejisan/seo-geo-visibility-studio)** (TypeScript, ★ 0, updated 2026-12-16) — 4-Step Hospitality SEO & AI Visibility (GEO) Pipeline, Brand-Safety Domain Crawler, and 6-Slide Executive Report Studio
 
-<sub>Auto-updated: 2026-12-16 10:40 UTC</sub>
+<sub>Auto-updated: 2026-12-17 04:00 UTC</sub>
 <!--END_SECTION:recent-repos-->
 
 ---
