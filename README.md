@@ -45,13 +45,13 @@
 ## Recently updated repositories
 
 <!--START_SECTION:recent-repos-->
-- **[SEO-Studio](https://github.com/nurunnobejisan/SEO-Studio)** (TypeScript, ★ 1, updated 2026-12-18) — Universal SEO, AEO, GEO, AIO & SXO Audit Studio + Chrome MV3 Extension: zero-egress live HTML crawler, 580px/920px SERP pixel budgeting, JSON-LD intelligence, and executive PDF reporting.
-- **[MapCitation-Studio](https://github.com/nurunnobejisan/MapCitation-Studio)** (HTML, ★ 0, updated 2026-12-18) — Zero-cost FastAPI app that generates up to 20,000 Google My Maps citation pins as one KML upload plus CSV backups — now themed with the SEO-Studio design system (light/dark, Geist, lime brand).
-- **[strategy-list-automation](https://github.com/nurunnobejisan/strategy-list-automation)** (Python, ★ 0, updated 2026-12-18) — Crawl any site, audit 166 directories and citation sources in real time, and export a Google Sheets-ready directory strategy list.
-- **[BanglaTau](https://github.com/nurunnobejisan/BanglaTau)** (Python, ★ 2, updated 2026-12-18) — BanglaTau-2000 (v20.0.0): 2,071-task executable Bangla, Banglish & South Asian AI agent benchmark across 8 domains & C0–C23 (MCP, A2A, Policy-RAG, OS, Invariants, Merkle).
-- **[schemacraft-ai](https://github.com/nurunnobejisan/schemacraft-ai)** (Python, ★ 0, updated 2026-12-16) — Automated Schema.org @graph generator, visual knowledge graph studio, and multi-tab Google Docs exporter
+- **[SEO-Studio](https://github.com/nurunnobejisan/SEO-Studio)** (TypeScript, ★ 1, updated 2026-12-19) — Universal SEO, AEO, GEO, AIO & SXO Audit Studio + Chrome MV3 Extension: zero-egress live HTML crawler, 580px/920px SERP pixel budgeting, JSON-LD intelligence, and executive PDF reporting.
+- **[BanglaTau](https://github.com/nurunnobejisan/BanglaTau)** (Python, ★ 2, updated 2026-12-19) — BanglaTau-2000 (v20.0.0): 2,071-task executable Bangla, Banglish & South Asian AI agent benchmark across 8 domains & C0–C23 (MCP, A2A, Policy-RAG, OS, Invariants, Merkle).
+- **[metacraft-studio](https://github.com/nurunnobejisan/metacraft-studio)** (TypeScript, ★ 0, updated 2026-12-19) — Section-Aware Meta Title & Description Engine (Zero Hosted-LLM Egress)
+- **[strategy-list-automation](https://github.com/nurunnobejisan/strategy-list-automation)** (Python, ★ 0, updated 2026-12-19) — Crawl any site, audit 166 directories and citation sources in real time, and export a Google Sheets-ready directory strategy list.
+- **[MapCitation-Studio](https://github.com/nurunnobejisan/MapCitation-Studio)** (HTML, ★ 0, updated 2026-12-19) — Zero-cost FastAPI app that generates up to 20,000 Google My Maps citation pins as one KML upload plus CSV backups — now themed with the SEO-Studio design system (light/dark, Geist, lime brand).
 
-<sub>Auto-updated: 2026-12-19 03:16 UTC</sub>
+<sub>Auto-updated: 2026-12-20 02:58 UTC</sub>
 <!--END_SECTION:recent-repos-->
 
 ---
