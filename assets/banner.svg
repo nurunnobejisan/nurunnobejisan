@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Building AI and Search Infrastructure for Bangla">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.10)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <!-- architectural brackets -->
+  <g stroke="#22D3EE" stroke-width="2" fill="none" opacity="0.55">
+    <path d="M 40 40 h 90 v 14 h -90 z"/>
+    <path d="M 40 40 v 90 h 14 v -90 z"/>
+    <path d="M 1240 40 h -90 v 14 h 90 z"/>
+    <path d="M 1240 40 v 90 h -14 v -90 z"/>
+  </g>
+  <g stroke="#A3E635" stroke-width="2" fill="none" opacity="0.4">
+    <path d="M 40 280 h 60 v -14 h -60 z"/>
+    <path d="M 40 280 v -90 h 14 v -90 z"/>
+    <path d="M 1240 280 h -60 v -14 h 60 z"/>
+    <path d="M 1240 280 v -90 h -14 v -90 z"/>
+  </g>
+  <!-- kicker -->
+  <text x="72" y="72" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="20" letter-spacing="4" fill="#94A3B8">NURUNNOBE JISAN</text>
+  <!-- headline -->
+  <text x="72" y="140" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="58" font-weight="800" fill="#E2E8F0">BUILDING AI &amp; SEARCH</text>
+  <text x="72" y="206" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="58" font-weight="800" fill="#E2E8F0">INFRASTRUCTURE FOR BANGLA</text>
+  <!-- subline -->
+  <text x="72" y="256" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="20" letter-spacing="1" fill="#22D3EE">SEO Engineering · Bengali NLP · AI Agents · Open Source</text>
+  <!-- footer -->
+  <text x="72" y="294" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18" fill="#94A3B8">Nurunnobe Jisan — Dhaka, Bangladesh</text>
+</svg>

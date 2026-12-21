@@ -1,0 +1,29 @@
+name: Links
+
+on:
+  push:
+    paths:
+      - "README.md"
+      - "assets/**"
+      - "scripts/check_links.py"
+  pull_request:
+    paths:
+      - "README.md"
+      - "assets/**"
+      - "scripts/check_links.py"
+  schedule:
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Check README links
+        run: python3 scripts/check_links.py
