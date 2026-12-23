@@ -62,7 +62,7 @@
 
 **Repo:** https://github.com/nurunnobejisan/BanglaTau · **Live demo / observatory:** https://nurunnobejisan.github.io/BanglaTau/
 
-**Status:** Package 21.0.0; launch scope = frozen 192-task v1.0 core; everything else experimental.
+**Status:** Version 1.0.0; launch scope = frozen 192-task v1.0 core; everything else experimental.
 
 ### 3. [Niyom](https://github.com/nurunnobejisan/niyom) — Time-aware knowledge graph for Bangladesh Bank circulars
 
