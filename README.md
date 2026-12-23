@@ -58,7 +58,7 @@
 - `pass^k` (k=1…4) scoring, language fidelity, failure taxonomy; model scores: not measured yet (honest empty leaderboard).
 - Code MIT / data CC BY 4.0; CI-enforced decontamination + brand blocklist.
 
-**Tech stack:** Python (3.10+) via uv; SQLite; local Ollama; MCP / A2A JSON-RPC runtimes; deterministic condition engine.
+**Tech stack:** Python (3.10+) via uv; duckdb; SQLite (domain DBs); local Ollama smoke baselines; deterministic condition engine.
 
 **Repo:** https://github.com/nurunnobejisan/BanglaTau · **Live demo / observatory:** https://nurunnobejisan.github.io/BanglaTau/
 
@@ -137,9 +137,9 @@
 
 - Python (pytest, ruff, mypy), GitHub Actions, Vercel, Docker; reproducible exports and attestation bundles.
 
-### Mobile (2022)
+### Mobile
 
-- Flutter / Dart (three legacy apps; no CI workflow).
+- Flutter / Dart (legacy demo and toolkit apps; no CI workflow).
 
 ---
 
