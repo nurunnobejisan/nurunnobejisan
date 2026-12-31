@@ -186,5 +186,5 @@ Note: no third-party (outside this account) contributions were found in the audi
 ## Contact
 
 - LinkedIn: [linkedin.com/in/nurunnobe](https://www.linkedin.com/in/nurunnobe/)
-- X / Twitter: [@nurunnobejisan](https://twitter.com/nurunnobejisan)
+- X / Twitter: [@nurunnobejisan](https://x.com/nurunnobejisan)
 - GitHub: [@nurunnobejisan](https://github.com/nurunnobejisan)

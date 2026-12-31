@@ -17,7 +17,9 @@ README = Path(__file__).resolve().parent.parent / "README.md"
 LINK_RE = re.compile(r"(!?)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 SKIP_RE = re.compile(r"^(mailto:|tel:|#|data:)")
 # Domains that block automated clients (return 999 to curl-like requests).
-SKIP_DOMAINS = ("linkedin.com",)
+# x.com/twitter.com serve 403 or rate-limit datacenter IPs intermittently —
+# the same link passes and fails on consecutive runs of the same commit.
+SKIP_DOMAINS = ("linkedin.com", "x.com", "twitter.com")
 
 
 def extract_links(text: str) -> list[str]:
